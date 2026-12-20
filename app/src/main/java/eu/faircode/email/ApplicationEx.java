@@ -324,6 +324,7 @@ public class ApplicationEx extends Application
         DisconnectBlacklist.init(this);
         I2pUpdate.init(this);
         ScreenLock.init(this);
+        EasyPrivacy.init(this);
 
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
             ServiceSynchronize.watchdog(this);
